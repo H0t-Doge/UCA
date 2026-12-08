@@ -14,4 +14,4 @@ Because why not?
 
 http://fuckg2y7frxv6lbrcomaylio4xqcgpy5onslzmcgo4spi4v3lbajl4qd.onion/
 
-Yes, that's the actual address.
+Please ignore the first four letters.
