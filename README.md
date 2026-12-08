@@ -1,6 +1,6 @@
 # UCA
 
-A stupidely simple chat app hosted on a Raspberry Pi, accessible over the Tor network.
+A stupidly simple chat app hosted on a Raspberry Pi, accessible over the Tor network.
 
 No bullshit, no useless features. Just chat.
 
@@ -12,4 +12,6 @@ Because why not?
 
 **Access**
 
-.onion address coming soon
+http://fuckg2y7frxv6lbrcomaylio4xqcgpy5onslzmcgo4spi4v3lbajl4qd.onion/
+
+Yes, that's the actual address.
