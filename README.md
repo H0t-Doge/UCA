@@ -10,4 +10,4 @@ Because why not?
 
 **Access**
 
-".onion address coming soon"
+.onion address coming soon
