@@ -1,12 +1,14 @@
-# UCA — Underground Chat App
+# UCA
 
-A minimalist chat app hosted on a Raspberry Pi, accessible over the Tor network.
+A stupidely simple chat app hosted on a Raspberry Pi, accessible over the Tor network.
 
-Just chat. No bullshit, no useless features.
+No bullshit, no useless features. Just chat.
+
 
 **Why Tor?**
 
 Because why not?
+
 
 **Access**
 
