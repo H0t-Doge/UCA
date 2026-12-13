@@ -1,6 +1,6 @@
 # UCA
 
-/!\ VIBE-CODED PROJECT /!\
+**/!\ VIBE-CODED PROJECT /!\**
 
 A stupidly simple chat app hosted on a Raspberry Pi, accessible over the Tor network.
 
